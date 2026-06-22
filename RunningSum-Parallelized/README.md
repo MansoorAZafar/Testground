@@ -12,6 +12,9 @@
 -------- AVG RUN --------
 
 Sequential:                         170 ms
+
 Optimized Paralel Padded:           120 ms
+
 Optimized Parallel Not Padded:      122 ms
+
 OMP 5.0 Solution:                   206 ms
